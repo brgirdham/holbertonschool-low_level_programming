@@ -24,9 +24,9 @@ printf("[%u] (nil)\n", current->len);
 else
 {
 printf("[%u] %s\n", current->len, current->str);
+}
 i++;
 current = current->next;
-}
 }
 return (i);
 }
