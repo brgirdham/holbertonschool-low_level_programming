@@ -11,6 +11,7 @@
  */
 list_t *add_node(list_t **head, const char *str)
 {
+size_t i;
 list_t *p;
 if (head == NULL)
 {
@@ -27,7 +28,12 @@ if (p->str == NULL)
 free(p);
 return (NULL);
 }
-p->len = strlen(str);
+i = 0;
+while (str[i] != '\0')
+{
+i++;
+}
+p->len = i;
 p->next = *head;
 *head = p;
 return (p);
