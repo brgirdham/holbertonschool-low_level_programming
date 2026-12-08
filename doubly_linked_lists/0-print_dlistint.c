@@ -1,6 +1,6 @@
 #include "lists.h"
 /**
- * print_distint - prints all the elements of a dlistint_t list
+ * print_dlistint - prints all the elements of a dlistint_t list
  * @h: pointer to the head of the list
  *
  * Return: the number of nodes
@@ -13,7 +13,7 @@ count = 0;
 current = h;
 while (current != NULL)
 	{
-		printf("%d", current->n);
+		printf("%d\n", current->n);
 		count++;
 		current = current->next;
 	}
