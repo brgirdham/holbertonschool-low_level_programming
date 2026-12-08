@@ -5,15 +5,15 @@
  *
  * Return: the number of nodes
  */
-size_t print_dlistint(const dlistint_t *h);
+size_t print_dlistint(const dlistint_t *h)
 {
-size_t count = 0;
+size_t count;
 const dlistint_t *current;
 count = 0;
 current = h;
 while (current != NULL)
 	{
-		printf("%d", h->n);
+		printf("%d", current->n);
 		count++;
 		current = current->next;
 	}
