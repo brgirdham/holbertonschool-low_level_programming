@@ -2,19 +2,19 @@
 /**
  * _puts_recursion - recursive string
  * @s: string to be printed
- * 
- * Return: VOID
+ *
+ * Return: Nothing
  */
 void _puts_recursion(char *s)
 {
 if (*s == '\0')
 {
-putchar('\n');
+_putchar('\n');
 return;
 }
 else
 {
-putchar(*s);
+_putchar(*s);
 s++;
 _puts_recursion(s);
 }
