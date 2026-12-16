@@ -12,7 +12,7 @@ if (guess * guess == n)
 {
 return (guess);
 }
-if guess * guess > n)
+if (guess * guess > n)
 {
 return (-1);
 }
